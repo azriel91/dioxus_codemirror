@@ -1,6 +1,6 @@
 # Changelog
 
-## unreleased
+## 0.4.0 (2026-12-31)
 
 * Update dioxus to `0.8.0-alpha4`. ([#7][#7])
 
